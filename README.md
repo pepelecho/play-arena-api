@@ -1,10 +1,10 @@
-# Play Arena API
+# API de retransmisiones deportivas
 
 Sports events with their start times and the channels that broadcast them in each country, as JSON files. There is no server and no API key: every address is a file you download.
 
 | Sports | Competitions | Participants | Known aliases | Upcoming events |
 |:---:|:---:|:---:|:---:|:---:|
-| **35** | **440** | **7,337** | **35,145** | **1,991** |
+| **35** | **440** | **7,337** | **35,145** | **1,964** |
 
 ## Files
 
@@ -53,4 +53,4 @@ Sports events with their start times and the channels that broadcast them in eac
 
 ## Updates
 
-The local network copy is updated every 10 minutes. The GitHub copy is published after each event classification, around 03:00, 08:00, 12:00 and 18:00 (Madrid time), and when corrections are made.
+This repository is updated automatically after each event classification, around 03:00, 08:00, 12:00 and 18:00 (Madrid time), and whenever corrections are made. If nothing has changed, nothing is published. GitHub may take a few minutes to serve the new files.
