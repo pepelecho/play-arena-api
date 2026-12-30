@@ -6,7 +6,7 @@ A free sports TV guide API: find which TV channel broadcasts a match in Spain, t
 
 | Sports | Competitions | Participants | Known aliases | Upcoming events |
 |:---:|:---:|:---:|:---:|:---:|
-| **35** | **446** | **7,351** | **35,161** | **2,014** |
+| **35** | **446** | **7,351** | **35,161** | **2,013** |
 
 ## Quick start
 
@@ -31,7 +31,7 @@ for (const e of events.filter(e => e.broadcasts.GBR)) {         // ESP, GBR, USA
 | `index.json` | Index: languages, countries, image base path and every file with its size and SHA-256 hash. |
 | `events/YYYY-MM-DD.json` | The events of one day (dates and times in UTC), with the channels of every country. |
 | `all.json` | Every event of every day in a single file. |
-| `countries/<COUNTRY>.json` | Only the events broadcast in one country, with only its channels. Each event has a `priority` (lower goes first): 0 top competition on TV, 1 top competition, 2 on TV, 3 streaming or bars only. The same value is in the seconds of `start`. |
+| `countries/<COUNTRY>.json` | Only the events broadcast in one country, with only its channels. Each event has a `priority` (lower goes first): 0 top competition on TV, 1 top competition, 2 on TV, 3 streaming or bars only. The same value is in the seconds of `start`. Events are listed by day and sport with each competition together, placed by its best event; `leaguePriority` is that best value. |
 | `catalog/sports.json` | Sports. |
 | `catalog/competitions/<sport>.json` | Competitions of one sport. |
 | `catalog/teams.json` | Every team and athlete in a single file. |
