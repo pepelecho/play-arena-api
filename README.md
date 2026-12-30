@@ -1,4 +1,4 @@
-# API de retransmisiones deportivas
+# Sports Broadcasting API
 
 Sports events with their start times and the channels that broadcast them in each country, as JSON files. There is no server and no API key: every address is a file you download.
 
