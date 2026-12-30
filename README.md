@@ -4,7 +4,7 @@ Sports events with their start times and the channels that broadcast them in eac
 
 | Sports | Competitions | Participants | Known aliases | Upcoming events |
 |:---:|:---:|:---:|:---:|:---:|
-| **35** | **440** | **7,337** | **35,146** | **1,994** |
+| **35** | **446** | **7,348** | **35,158** | **2,023** |
 
 ## Files
 
