@@ -1,10 +1,28 @@
-# Sports Broadcasting API
+# Sports API & TV Schedule — free static JSON
 
 Sports events with their start times and the channels that broadcast them in each country, as JSON files. There is no server and no API key: every address is a file you download.
 
+A free sports TV guide API: find which TV channel broadcasts a match in Spain, the United Kingdom, the United States, Germany, France, Italy or Portugal. Fixtures for football (soccer), basketball, ice hockey, tennis, volleyball, American football, handball, cricket, rugby, cycling, winter sports and more, with teams, competitions, crests and logos.
+
 | Sports | Competitions | Participants | Known aliases | Upcoming events |
 |:---:|:---:|:---:|:---:|:---:|
-| **35** | **446** | **7,348** | **35,158** | **2,023** |
+| **35** | **446** | **7,348** | **35,158** | **2,021** |
+
+## Quick start
+
+- Index of every file: <https://raw.githubusercontent.com/pepelecho/play-arena-api/main/index.json>
+- Every event: <https://raw.githubusercontent.com/pepelecho/play-arena-api/main/all.json>
+
+```js
+const base = "https://raw.githubusercontent.com/pepelecho/play-arena-api/main/";
+const today = new Date().toISOString().slice(0, 10);            // UTC day
+const { events } = await (await fetch(`${base}events/${today}.json`)).json();
+
+for (const e of events.filter(e => e.broadcasts.GBR)) {         // ESP, GBR, USA, DEU, FRA, ITA, PRT
+  const teams = e.participants.map(p => p.name).join(" - ");
+  console.log(e.start, e.sport.names.en, teams, e.broadcasts.GBR.map(c => c.name).join(", "));
+}
+```
 
 ## Files
 
