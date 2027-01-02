@@ -6,7 +6,7 @@ A free sports TV guide API: find which TV channel broadcasts a match in Spain, t
 
 | Sports | Competitions | Participants | Known aliases | Upcoming events |
 |:---:|:---:|:---:|:---:|:---:|
-| **35** | **472** | **7,436** | **35,273** | **2,188** |
+| **35** | **472** | **7,436** | **35,273** | **2,186** |
 
 ## Quick start
 
