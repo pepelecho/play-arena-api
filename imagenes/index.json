@@ -1,5 +1,5 @@
 {
-    "total": 7354,
+    "total": 7356,
     "imagenes": [
         {
             "tipo": "channel",
@@ -4593,15 +4593,6 @@
         },
         {
             "tipo": "competition",
-            "id": 603,
-            "ruta": "competitions/ice-hockey/WLD/iihf-world-juniors.webp",
-            "sha256": "0b9b9eb429dc876422fbcc60cba4b44141ee7c1798c0dd9ddc86b53a8afd8578",
-            "ancho": 138,
-            "alto": 256,
-            "bytes": 7864
-        },
-        {
-            "tipo": "competition",
             "id": 507,
             "ruta": "competitions/martial-arts/CZE/oktagon-100.webp",
             "sha256": "0231825eecfb3595b7f2c7970fcaea2ae7ef1cf4ba5d51080b0061e8113863cc",
@@ -5188,7 +5179,7 @@
         {
             "tipo": "competition",
             "id": 8,
-            "ruta": "competitions/soccer/DEU/bundesliga.webp",
+            "ruta": "competitions/soccer/DEU/bundesliga-men.webp",
             "sha256": "e7edd549a42536739474d9b05b95c20b7776873a3bc7ca21823320631a6fd526",
             "ancho": 144,
             "alto": 144,
@@ -46719,6 +46710,33 @@
             "ancho": 200,
             "alto": 200,
             "bytes": 6152
+        },
+        {
+            "tipo": "team",
+            "id": 12806,
+            "ruta": "teams/soccer/INT/benfica-feminino.webp",
+            "sha256": "05b0206ab43da75d50b9c927d5a44936c195c53c19f0211ddb0c0145ac4c968b",
+            "ancho": 80,
+            "alto": 80,
+            "bytes": 3560
+        },
+        {
+            "tipo": "team",
+            "id": 12800,
+            "ruta": "teams/soccer/INT/vitoria-guimaraes-b.webp",
+            "sha256": "3a0a2ea9168cd912b3029cc3a7f08095a4ce06e8c2d65b0bcfb895598624d4c5",
+            "ancho": 80,
+            "alto": 80,
+            "bytes": 2304
+        },
+        {
+            "tipo": "team",
+            "id": 12807,
+            "ruta": "teams/soccer/INT/vitoria-sc-feminino.webp",
+            "sha256": "3a0a2ea9168cd912b3029cc3a7f08095a4ce06e8c2d65b0bcfb895598624d4c5",
+            "ancho": 80,
+            "alto": 80,
+            "bytes": 2304
         },
         {
             "tipo": "team",
